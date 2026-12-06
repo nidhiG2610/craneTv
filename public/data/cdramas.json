@@ -1,29 +1,5 @@
 [
   {
-    "id": 79481,
-    "title": "Fights Break Sphere",
-    "originalTitle": "斗破苍穹",
-    "overview": "In a land where no magic is present. A land where the strong make the rules and weak have to obey. A land filled with alluring treasures and beauty, yet also filled with unforeseen danger. Three years ago, Xiao Yan, who had shown talents none had seen in decades, suddenly lost everything. His powers, his reputation, and his promise to his mother. What sorcery has caused him to lose all of his powers? And why has his fiancee suddenly shown up?",
-    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
-    "rating": 8.2,
-    "voteCount": 66,
-    "firstAired": "2017-01-07",
-    "year": "2017",
-    "genreIds": [
-      16,
-      10759
-    ],
-    "popularity": 60.0162,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Action & Adventure"
-    ]
-  },
-  {
     "id": 106449,
     "title": "A Record of a Mortal's Journey to Immortality",
     "originalTitle": "凡人修仙传",
@@ -39,7 +15,31 @@
       16,
       10759
     ],
-    "popularity": 61.7909,
+    "popularity": 62.1783,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ]
+  },
+  {
+    "id": 79481,
+    "title": "Fights Break Sphere",
+    "originalTitle": "斗破苍穹",
+    "overview": "In a land where no magic is present. A land where the strong make the rules and weak have to obey. A land filled with alluring treasures and beauty, yet also filled with unforeseen danger. Three years ago, Xiao Yan, who had shown talents none had seen in decades, suddenly lost everything. His powers, his reputation, and his promise to his mother. What sorcery has caused him to lose all of his powers? And why has his fiancee suddenly shown up?",
+    "poster": "https://image.tmdb.org/t/p/w500/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/oyoahIcdamTXwjIaL3CqZ1v5CLl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cTCn2EO69SERNfhaezJMoqBom4G.jpg",
+    "rating": 8.2,
+    "voteCount": 66,
+    "firstAired": "2017-01-07",
+    "year": "2017",
+    "genreIds": [
+      16,
+      10759
+    ],
+    "popularity": 59.5366,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -64,12 +64,40 @@
       10765,
       10759
     ],
-    "popularity": 44.2216,
+    "popularity": 53.8353,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Animation",
       "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ]
+  },
+  {
+    "id": 211089,
+    "title": "Strange Tales of Tang Dynasty",
+    "originalTitle": "唐朝诡事录",
+    "overview": "General Lu Lingfeng and Detective Su Wuming uncover supernatural mysteries and hidden conspiracies threatening the empire during Emperor Xuanzong’s reign.",
+    "poster": "https://image.tmdb.org/t/p/w500/nyhBueT07zQS7wWLYFDNO8LdO3N.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/nyhBueT07zQS7wWLYFDNO8LdO3N.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8b5yXvmWSOl64Abk1wMYhzs4OnP.jpg",
+    "rating": 8.2,
+    "voteCount": 55,
+    "firstAired": "2022-09-27",
+    "year": "2022",
+    "genreIds": [
+      9648,
+      80,
+      18,
+      10759
+    ],
+    "popularity": 42.4426,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Mystery",
+      "Crime",
+      "Drama",
       "Action & Adventure"
     ]
   },
@@ -82,7 +110,7 @@
     "posterSmall": "https://image.tmdb.org/t/p/w185/4ooPDiPcEPylDcFKg9koGkoW6GC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9URu8gMwjwjtSAUbaAevlIjYqSs.jpg",
     "rating": 8,
-    "voteCount": 60,
+    "voteCount": 61,
     "firstAired": "2018-01-13",
     "year": "2018",
     "genreIds": [
@@ -90,7 +118,7 @@
       18,
       10759
     ],
-    "popularity": 40.9301,
+    "popularity": 41.8168,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -117,7 +145,7 @@
       10765,
       10768
     ],
-    "popularity": 36.5025,
+    "popularity": 34.2448,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -128,31 +156,25 @@
     ]
   },
   {
-    "id": 211089,
-    "title": "Strange Tales of Tang Dynasty",
-    "originalTitle": "唐朝诡事录",
-    "overview": "General Lu Lingfeng and Detective Su Wuming uncover supernatural mysteries and hidden conspiracies threatening the empire during Emperor Xuanzong’s reign.",
-    "poster": "https://image.tmdb.org/t/p/w500/nyhBueT07zQS7wWLYFDNO8LdO3N.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/nyhBueT07zQS7wWLYFDNO8LdO3N.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8b5yXvmWSOl64Abk1wMYhzs4OnP.jpg",
-    "rating": 8.2,
-    "voteCount": 55,
-    "firstAired": "2022-09-27",
-    "year": "2022",
+    "id": 64197,
+    "title": "Nirvana in Fire",
+    "originalTitle": "琅琊榜",
+    "overview": "Weakened by illness but strong in mind, Mei Changsu enters court politics to seek justice for a tragedy long forgotten.",
+    "poster": "https://image.tmdb.org/t/p/w500/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4pBohJyXnAf7yvzyMTD1953RIjY.jpg",
+    "rating": 8.8,
+    "voteCount": 79,
+    "firstAired": "2015-09-19",
+    "year": "2015",
     "genreIds": [
-      9648,
-      80,
-      18,
-      10759
+      18
     ],
-    "popularity": 35.3925,
+    "popularity": 26.0571,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Mystery",
-      "Crime",
-      "Drama",
-      "Action & Adventure"
+      "Drama"
     ]
   },
   {
@@ -173,7 +195,7 @@
       10759,
       35
     ],
-    "popularity": 26.6879,
+    "popularity": 25.4392,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -181,34 +203,6 @@
       "Sci-Fi & Fantasy",
       "Action & Adventure",
       "Comedy"
-    ]
-  },
-  {
-    "id": 98123,
-    "title": "The Daily Life of the Immortal King",
-    "originalTitle": "仙王的日常生活",
-    "overview": "As a cultivation genius who has achieved a new realm every two years since he was a year old, Wang Ling is a near-invincible existence with prowess far beyond his control. But now that he’s sixteen, he faces his greatest battle yet – Senior High School. With one challenge after another popping up, his plans for a low-key high school life seem further and further away…",
-    "poster": "https://image.tmdb.org/t/p/w500/7By0jV3kf9MVvv3X3K8u4mhRUwp.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/7By0jV3kf9MVvv3X3K8u4mhRUwp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/Q7AZOhmO9NGO6WRzu0uKh2dbWO.jpg",
-    "rating": 8.3,
-    "voteCount": 737,
-    "firstAired": "2020-01-18",
-    "year": "2020",
-    "genreIds": [
-      16,
-      35,
-      10759,
-      10765
-    ],
-    "popularity": 25.2798,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -228,7 +222,7 @@
       10759,
       10768
     ],
-    "popularity": 24.7894,
+    "popularity": 24.2718,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -238,25 +232,31 @@
     ]
   },
   {
-    "id": 64197,
-    "title": "Nirvana in Fire",
-    "originalTitle": "琅琊榜",
-    "overview": "Weakened by illness but strong in mind, Mei Changsu enters court politics to seek justice for a tragedy long forgotten.",
-    "poster": "https://image.tmdb.org/t/p/w500/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/taqGVujrSxaRrEXuGlIHGVRi3m4.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/4pBohJyXnAf7yvzyMTD1953RIjY.jpg",
-    "rating": 8.8,
-    "voteCount": 79,
-    "firstAired": "2015-09-19",
-    "year": "2015",
+    "id": 98123,
+    "title": "The Daily Life of the Immortal King",
+    "originalTitle": "仙王的日常生活",
+    "overview": "As a cultivation genius who has achieved a new realm every two years since he was a year old, Wang Ling is a near-invincible existence with prowess far beyond his control. But now that he’s sixteen, he faces his greatest battle yet – Senior High School. With one challenge after another popping up, his plans for a low-key high school life seem further and further away…",
+    "poster": "https://image.tmdb.org/t/p/w500/7By0jV3kf9MVvv3X3K8u4mhRUwp.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/7By0jV3kf9MVvv3X3K8u4mhRUwp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/Q7AZOhmO9NGO6WRzu0uKh2dbWO.jpg",
+    "rating": 8.3,
+    "voteCount": 738,
+    "firstAired": "2020-01-18",
+    "year": "2020",
     "genreIds": [
-      18
+      16,
+      35,
+      10759,
+      10765
     ],
-    "popularity": 25.3229,
+    "popularity": 23.0422,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Drama"
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -274,11 +274,35 @@
     "genreIds": [
       18
     ],
-    "popularity": 21.1787,
+    "popularity": 22.4847,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Drama"
+    ]
+  },
+  {
+    "id": 68809,
+    "title": "iPartment",
+    "originalTitle": "爱情公寓",
+    "overview": "",
+    "poster": "https://image.tmdb.org/t/p/w500/jLMUydug1jJxAZdAuT5Y2JnjvQI.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/jLMUydug1jJxAZdAuT5Y2JnjvQI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/s0IbaQ6Ielysg7gsizR5amtOEmr.jpg",
+    "rating": 6.9,
+    "voteCount": 51,
+    "firstAired": "2009-08-05",
+    "year": "2009",
+    "genreIds": [
+      18,
+      35
+    ],
+    "popularity": 20.0082,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Comedy"
     ]
   },
   {
@@ -290,7 +314,7 @@
     "posterSmall": "https://image.tmdb.org/t/p/w185/hCt2bLRGTCjHGqtV5FP3Img6w1h.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/w3agwUSMpJ4X9t1jGrDtqqRPjDQ.jpg",
     "rating": 8,
-    "voteCount": 156,
+    "voteCount": 157,
     "firstAired": "2021-04-30",
     "year": "2021",
     "genreIds": [
@@ -299,13 +323,113 @@
       9648,
       18
     ],
-    "popularity": 18.5097,
+    "popularity": 19.9146,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Animation",
       "Sci-Fi & Fantasy",
       "Mystery",
+      "Drama"
+    ]
+  },
+  {
+    "id": 210757,
+    "title": "The Knockout",
+    "originalTitle": "狂飙",
+    "overview": "20 years of perseverance, hot-blooded teenagers finally become the people's hero.",
+    "poster": "https://image.tmdb.org/t/p/w500/lj59bRXsKXuAKr5M6YzajnKvnT7.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/lj59bRXsKXuAKr5M6YzajnKvnT7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qfiSlA28MfMm6YHrFl42wZlXE5N.jpg",
+    "rating": 8.2,
+    "voteCount": 114,
+    "firstAired": "2023-01-14",
+    "year": "2023",
+    "genreIds": [
+      18,
+      10759,
+      80
+    ],
+    "popularity": 18.3329,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Crime"
+    ]
+  },
+  {
+    "id": 250060,
+    "title": "The First Frost",
+    "originalTitle": "难哄",
+    "overview": "Wen Yifan, by chance, ends up living with her high school classmate Sang Yan, whom she once rejected. They keep their distance until Wen Yifan learns from Sang Yan that she sleepwalks, intertwining their lives once more.",
+    "poster": "https://image.tmdb.org/t/p/w500/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lO2CqipALTHkRblLIRDKgtMgwxX.jpg",
+    "rating": 8.5,
+    "voteCount": 92,
+    "firstAired": "2025-02-18",
+    "year": "2025",
+    "genreIds": [
+      18
+    ],
+    "popularity": 17.6482,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 79141,
+    "title": "Scissor Seven",
+    "originalTitle": "刺客伍六七",
+    "overview": "Seeking to recover his memory, a scissor-wielding, hairdressing, bungling quasi-assassin stumbles into a struggle for power among feuding factions.",
+    "poster": "https://image.tmdb.org/t/p/w500/mSLSrOndwNoompAARPHBaxF2E6E.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/mSLSrOndwNoompAARPHBaxF2E6E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/80AhZSbY4eYe7HZnmkqX18ZcAFj.jpg",
+    "rating": 8.6,
+    "voteCount": 804,
+    "firstAired": "2018-04-25",
+    "year": "2018",
+    "genreIds": [
+      16,
+      35,
+      10759,
+      10765
+    ],
+    "popularity": 17.5607,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 13923,
+    "title": "Journey to the West",
+    "originalTitle": "西游记",
+    "overview": "Journey to the West is a Chinese television series adapted from the classical novel of the same title. The series was first broadcast on CCTV in China on 1 October 1986. The series became an instant classic in China and is still being praised as the best and most authentic interpretation of the novel. Unadapted portions of the original story were later covered in the second season, which was released in 1999.",
+    "poster": "https://image.tmdb.org/t/p/w500/XQHP9xEE1yEnvPpAQLSkjS6aKy.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/XQHP9xEE1yEnvPpAQLSkjS6aKy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vbl5Spyx3vEkxvtAVFYji6Z0Z7v.jpg",
+    "rating": 8.4,
+    "voteCount": 67,
+    "firstAired": "1986-02-09",
+    "year": "1986",
+    "genreIds": [
+      10759,
+      18
+    ],
+    "popularity": 16.8935,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Action & Adventure",
       "Drama"
     ]
   },
@@ -326,133 +450,13 @@
       18,
       10751
     ],
-    "popularity": 18.1099,
+    "popularity": 16.7932,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Comedy",
       "Drama",
       "Family"
-    ]
-  },
-  {
-    "id": 250060,
-    "title": "The First Frost",
-    "originalTitle": "难哄",
-    "overview": "Wen Yifan, by chance, ends up living with her high school classmate Sang Yan, whom she once rejected. They keep their distance until Wen Yifan learns from Sang Yan that she sleepwalks, intertwining their lives once more.",
-    "poster": "https://image.tmdb.org/t/p/w500/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/ywkwBd65CMvC33DDVFOQqr4mrVQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/lO2CqipALTHkRblLIRDKgtMgwxX.jpg",
-    "rating": 8.5,
-    "voteCount": 92,
-    "firstAired": "2025-02-18",
-    "year": "2025",
-    "genreIds": [
-      18
-    ],
-    "popularity": 17.656,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 216445,
-    "title": "Fireworks of My Heart",
-    "originalTitle": "我的人间烟火",
-    "overview": "Fire chief Song Yan and emergency doctor Xu Qin were separated by family opposition when they were younger. Now ten years later, they meet again due to their professions. After experiencing life and death together, they manage to find their way back, working together and encouraging each other. They acknowledge each other's individual growth after years apart, but will they be able to overcome the obstacles in their path this time to stay together?",
-    "poster": "https://image.tmdb.org/t/p/w500/fCSMFp7vul2YjgPD7mSiIaldMsR.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/fCSMFp7vul2YjgPD7mSiIaldMsR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/oQBv5KUDuceheaYL8nMmF7Dg3K8.jpg",
-    "rating": 7.9,
-    "voteCount": 74,
-    "firstAired": "2023-07-05",
-    "year": "2023",
-    "genreIds": [
-      10759,
-      18
-    ],
-    "popularity": 17.5655,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Action & Adventure",
-      "Drama"
-    ]
-  },
-  {
-    "id": 68809,
-    "title": "iPartment",
-    "originalTitle": "爱情公寓",
-    "overview": "",
-    "poster": "https://image.tmdb.org/t/p/w500/jLMUydug1jJxAZdAuT5Y2JnjvQI.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/jLMUydug1jJxAZdAuT5Y2JnjvQI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/s0IbaQ6Ielysg7gsizR5amtOEmr.jpg",
-    "rating": 6.9,
-    "voteCount": 51,
-    "firstAired": "2009-08-05",
-    "year": "2009",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 17.576,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 137206,
-    "title": "Till the End of the Moon",
-    "originalTitle": "长月烬明",
-    "overview": "In an era when the demons are in power, they are the masters of the despicable cultivators and mortals. The cultivator elders deem it necessary to send someone back in time to determine the origin of the demon lord and to prevent his awakening. Li Susu accepts the mission, becoming the mortal Ye Xiwu, General Ye's third daughter, who is married to Tantai Jin, the hostage prince and future demon lord. She is determined to destroy Tantai Jin, who, in the future, will massacre many. But as a witness to Tantai Jin's past life and rise to power, an unexpected tale emerges, one complicating her quest.",
-    "poster": "https://image.tmdb.org/t/p/w500/59oVahQMDsLuWocUzSdQRqHVQRk.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/59oVahQMDsLuWocUzSdQRqHVQRk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5fhS6Bh4VnF0SOZyZnhNpc0XHDb.jpg",
-    "rating": 8.3,
-    "voteCount": 68,
-    "firstAired": "2023-04-06",
-    "year": "2023",
-    "genreIds": [
-      18
-    ],
-    "popularity": 17.9433,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 79141,
-    "title": "Scissor Seven",
-    "originalTitle": "刺客伍六七",
-    "overview": "Seeking to recover his memory, a scissor-wielding, hairdressing, bungling quasi-assassin stumbles into a struggle for power among feuding factions.",
-    "poster": "https://image.tmdb.org/t/p/w500/mSLSrOndwNoompAARPHBaxF2E6E.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/mSLSrOndwNoompAARPHBaxF2E6E.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/80AhZSbY4eYe7HZnmkqX18ZcAFj.jpg",
-    "rating": 8.6,
-    "voteCount": 803,
-    "firstAired": "2018-04-25",
-    "year": "2018",
-    "genreIds": [
-      16,
-      35,
-      10759,
-      10765
-    ],
-    "popularity": 17.7595,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Comedy",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -472,135 +476,13 @@
       10765,
       10759
     ],
-    "popularity": 16.2565,
+    "popularity": 16.7919,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Drama",
       "Sci-Fi & Fantasy",
       "Action & Adventure"
-    ]
-  },
-  {
-    "id": 254821,
-    "title": "Perfect Match",
-    "originalTitle": "五福临门",
-    "overview": "In the bustling capital of Bianjing during the Northern Song Dynasty, Madam Li moves her family in search of better marriage prospects for her five beautiful but quirky daughters, whose love lives have long been her worry. Each daughter, though famous for her beauty and wit, comes with unique quirks: the eldest, Shou Hua, has no interest in remarrying after early widowhood; the third, Kang Ning, is fierce and headstrong; the fourth, Hao De, is well-meaning but blunt; and the youngest, Le Shan, is spoiled and selective.  Challenges abound as they face unexpected setbacks, including a cold reception from the already-married sister they came to visit. As the family reestablishes their business, they navigate a series of humorous and heartwarming misadventures, ultimately finding love and fulfilling their mother’s hopes in this lively tale of family and romance.",
-    "poster": "https://image.tmdb.org/t/p/w500/pAPupcfdOmTu1T0IS6cy3cmNYp1.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/pAPupcfdOmTu1T0IS6cy3cmNYp1.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/pg4xOroBDlxIhRK1m5xFyLgXrVD.jpg",
-    "rating": 8.1,
-    "voteCount": 65,
-    "firstAired": "2025-01-25",
-    "year": "2025",
-    "genreIds": [
-      18
-    ],
-    "popularity": 15.3496,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 70311,
-    "title": "Full-Time Magister",
-    "originalTitle": "全职法师",
-    "overview": "After waking up, Mo Fan suddenly finds himself in a world where schools teach magic and monsters eat humans. However, his own situation hasn’t really changed that much. Labelled the loser of his school, he wants to afford a better life for his physical disabled sister, who is in a wheelchair, and his father. To make it possible, he took on the goal to become the best magician and to show everyone that one’s status in society is not important to achieve this.",
-    "poster": "https://image.tmdb.org/t/p/w500/csprfx9Vp7n5eINBT9DWKPa6r4g.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/csprfx9Vp7n5eINBT9DWKPa6r4g.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9fOVK3e3SXQgkjPkCtEN5SRdpEg.jpg",
-    "rating": 7.2,
-    "voteCount": 56,
-    "firstAired": "2016-09-02",
-    "year": "2016",
-    "genreIds": [
-      35,
-      16,
-      10759,
-      10765
-    ],
-    "popularity": 15.7767,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Comedy",
-      "Animation",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ]
-  },
-  {
-    "id": 279041,
-    "title": "Speed and Love",
-    "originalTitle": "双轨",
-    "overview": "After her parents' divorce, Jiang Mu reunites with her adopted brother Jin Chao, now a hardened young man living a dangerous life in Thailand. Despite their growing distance, Jiang Mu's unwavering love helps bridge the gap between them, leading to a journey of healing and redemption as they fight to rebuild their bond and face their struggles together.",
-    "poster": "https://image.tmdb.org/t/p/w500/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg",
-    "rating": 8.4,
-    "voteCount": 52,
-    "firstAired": "2025-12-12",
-    "year": "2025",
-    "genreIds": [
-      18,
-      10759
-    ],
-    "popularity": 14.7841,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Action & Adventure"
-    ]
-  },
-  {
-    "id": 210757,
-    "title": "The Knockout",
-    "originalTitle": "狂飙",
-    "overview": "20 years of perseverance, hot-blooded teenagers finally become the people's hero.",
-    "poster": "https://image.tmdb.org/t/p/w500/lj59bRXsKXuAKr5M6YzajnKvnT7.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/lj59bRXsKXuAKr5M6YzajnKvnT7.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/i4xRsWEAwGgL5wMm8jrBbxxXKEI.jpg",
-    "rating": 8.2,
-    "voteCount": 114,
-    "firstAired": "2023-01-14",
-    "year": "2023",
-    "genreIds": [
-      18,
-      10759,
-      80
-    ],
-    "popularity": 14.8821,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Action & Adventure",
-      "Crime"
-    ]
-  },
-  {
-    "id": 71673,
-    "title": "Princess Agents",
-    "originalTitle": "特工皇妃楚乔传",
-    "overview": "During the Warring Period, slave girl Chu Qiao survives a deadly hunting game and is drawn into the ruthless power struggles of the Yuwen family. Trained by Yuwen Yue and bonded with Prince Yan Xun, she faces betrayal and war. As Yan Xun becomes consumed by revenge, Chu Qiao forges her own path, rising as a military strategist and fighting to end slavery.",
-    "poster": "https://image.tmdb.org/t/p/w500/ryD5pRIG4YCcRhd0imRu3A2XZ18.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/ryD5pRIG4YCcRhd0imRu3A2XZ18.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/no8e871eeA9RJDFxvuQqSnwrPMZ.jpg",
-    "rating": 7.6,
-    "voteCount": 235,
-    "firstAired": "2017-06-05",
-    "year": "2017",
-    "genreIds": [
-      18
-    ],
-    "popularity": 14.3605,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
     ]
   },
   {
@@ -622,7 +504,7 @@
       10751,
       35
     ],
-    "popularity": 14.4357,
+    "popularity": 16.7358,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -634,6 +516,124 @@
     ]
   },
   {
+    "id": 216445,
+    "title": "Fireworks of My Heart",
+    "originalTitle": "我的人间烟火",
+    "overview": "Fire chief Song Yan and emergency doctor Xu Qin were separated by family opposition when they were younger. Now ten years later, they meet again due to their professions. After experiencing life and death together, they manage to find their way back, working together and encouraging each other. They acknowledge each other's individual growth after years apart, but will they be able to overcome the obstacles in their path this time to stay together?",
+    "poster": "https://image.tmdb.org/t/p/w500/fCSMFp7vul2YjgPD7mSiIaldMsR.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/fCSMFp7vul2YjgPD7mSiIaldMsR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/oQBv5KUDuceheaYL8nMmF7Dg3K8.jpg",
+    "rating": 7.9,
+    "voteCount": 74,
+    "firstAired": "2023-07-05",
+    "year": "2023",
+    "genreIds": [
+      10759,
+      18
+    ],
+    "popularity": 15.4393,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Action & Adventure",
+      "Drama"
+    ]
+  },
+  {
+    "id": 272059,
+    "title": "TO BE HERO X",
+    "originalTitle": "凸变英雄X",
+    "overview": "In a world full of brilliant heroes, it’s the trust of fans that turns heroes into superheroes. If a hero loses the people’s trust, they lose their special abilities. Trust value is collected, quantified, and used to determine a hero’s ranking, displayed on their wrist. Every two years, the top heroes go to a tournament to fight, determine new trust values, and earn their rankings.",
+    "poster": "https://image.tmdb.org/t/p/w500/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xBqKMyb3VjJSjOAw7RunDVwYA3Q.jpg",
+    "rating": 8.5,
+    "voteCount": 151,
+    "firstAired": "2025-04-06",
+    "year": "2025",
+    "genreIds": [
+      16,
+      10759,
+      10765
+    ],
+    "popularity": 15.5915,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 279041,
+    "title": "Speed and Love",
+    "originalTitle": "双轨",
+    "overview": "After her parents' divorce, Jiang Mu reunites with her adopted brother Jin Chao, now a hardened young man living a dangerous life in Thailand. Despite their growing distance, Jiang Mu's unwavering love helps bridge the gap between them, leading to a journey of healing and redemption as they fight to rebuild their bond and face their struggles together.",
+    "poster": "https://image.tmdb.org/t/p/w500/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/x1pblSVT4xtiZMN0sjn0ql5NMuA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wCBgNbukU0eaTCdJrtX4wMpjfgx.jpg",
+    "rating": 8.4,
+    "voteCount": 52,
+    "firstAired": "2025-12-12",
+    "year": "2025",
+    "genreIds": [
+      18,
+      10759
+    ],
+    "popularity": 15.4433,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Action & Adventure"
+    ]
+  },
+  {
+    "id": 137206,
+    "title": "Till the End of the Moon",
+    "originalTitle": "长月烬明",
+    "overview": "In an era when the demons are in power, they are the masters of the despicable cultivators and mortals. The cultivator elders deem it necessary to send someone back in time to determine the origin of the demon lord and to prevent his awakening. Li Susu accepts the mission, becoming the mortal Ye Xiwu, General Ye's third daughter, who is married to Tantai Jin, the hostage prince and future demon lord. She is determined to destroy Tantai Jin, who, in the future, will massacre many. But as a witness to Tantai Jin's past life and rise to power, an unexpected tale emerges, one complicating her quest.",
+    "poster": "https://image.tmdb.org/t/p/w500/59oVahQMDsLuWocUzSdQRqHVQRk.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/59oVahQMDsLuWocUzSdQRqHVQRk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5fhS6Bh4VnF0SOZyZnhNpc0XHDb.jpg",
+    "rating": 8.3,
+    "voteCount": 68,
+    "firstAired": "2023-04-06",
+    "year": "2023",
+    "genreIds": [
+      18
+    ],
+    "popularity": 16.7509,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 254821,
+    "title": "Perfect Match",
+    "originalTitle": "五福临门",
+    "overview": "In the bustling capital of Bianjing during the Northern Song Dynasty, Madam Li moves her family in search of better marriage prospects for her five beautiful but quirky daughters, whose love lives have long been her worry. Each daughter, though famous for her beauty and wit, comes with unique quirks: the eldest, Shou Hua, has no interest in remarrying after early widowhood; the third, Kang Ning, is fierce and headstrong; the fourth, Hao De, is well-meaning but blunt; and the youngest, Le Shan, is spoiled and selective.  Challenges abound as they face unexpected setbacks, including a cold reception from the already-married sister they came to visit. As the family reestablishes their business, they navigate a series of humorous and heartwarming misadventures, ultimately finding love and fulfilling their mother’s hopes in this lively tale of family and romance.",
+    "poster": "https://image.tmdb.org/t/p/w500/pAPupcfdOmTu1T0IS6cy3cmNYp1.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/pAPupcfdOmTu1T0IS6cy3cmNYp1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pg4xOroBDlxIhRK1m5xFyLgXrVD.jpg",
+    "rating": 8.1,
+    "voteCount": 65,
+    "firstAired": "2025-01-25",
+    "year": "2025",
+    "genreIds": [
+      18
+    ],
+    "popularity": 15.5973,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
     "id": 232230,
     "title": "Lord of Mysteries",
     "originalTitle": "诡秘之主",
@@ -642,7 +642,7 @@
     "posterSmall": "https://image.tmdb.org/t/p/w185/c8fHePq3yTn3WvZd4hupkHwsjm5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gdvUUqWutEulHSB4JBoWWnbsLo6.jpg",
     "rating": 8.6,
-    "voteCount": 190,
+    "voteCount": 192,
     "firstAired": "2025-06-28",
     "year": "2025",
     "genreIds": [
@@ -651,7 +651,7 @@
       10765,
       10759
     ],
-    "popularity": 14.5102,
+    "popularity": 15.4568,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -659,6 +659,34 @@
       "Mystery",
       "Sci-Fi & Fantasy",
       "Action & Adventure"
+    ]
+  },
+  {
+    "id": 70311,
+    "title": "Full-Time Magister",
+    "originalTitle": "全职法师",
+    "overview": "After waking up, Mo Fan suddenly finds himself in a world where schools teach magic and monsters eat humans. However, his own situation hasn’t really changed that much. Labelled the loser of his school, he wants to afford a better life for his physical disabled sister, who is in a wheelchair, and his father. To make it possible, he took on the goal to become the best magician and to show everyone that one’s status in society is not important to achieve this.",
+    "poster": "https://image.tmdb.org/t/p/w500/csprfx9Vp7n5eINBT9DWKPa6r4g.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/csprfx9Vp7n5eINBT9DWKPa6r4g.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9fOVK3e3SXQgkjPkCtEN5SRdpEg.jpg",
+    "rating": 7.2,
+    "voteCount": 56,
+    "firstAired": "2016-09-02",
+    "year": "2016",
+    "genreIds": [
+      35,
+      16,
+      10759,
+      10765
+    ],
+    "popularity": 15.1166,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Comedy",
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -676,7 +704,7 @@
     "genreIds": [
       18
     ],
-    "popularity": 14.1245,
+    "popularity": 14.3145,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -684,25 +712,197 @@
     ]
   },
   {
-    "id": 220269,
-    "title": "The Prisoner of Beauty",
-    "originalTitle": "折腰",
-    "overview": "Xiao Qiao, a clever girl from the Qiao family, marries Wei Shao, the brave and kind master of the Wei family. Despite initial wariness due to ancestral grievances, Xiao Qiao and Wei Shao navigate their relationship with humor and determination. As they face challenges together, they come to appreciate each other's qualities through their warm daily life, intertwined with family and national affairs, and work to restore peace and resolve conflicts.",
-    "poster": "https://image.tmdb.org/t/p/w500/mXbZ5aH4uhao6Dpd884USvATMfo.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/mXbZ5aH4uhao6Dpd884USvATMfo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/hew9LSQW4wk63aN1Z7cEBTISL9B.jpg",
-    "rating": 8.8,
-    "voteCount": 60,
-    "firstAired": "2025-05-13",
-    "year": "2025",
+    "id": 71673,
+    "title": "Princess Agents",
+    "originalTitle": "特工皇妃楚乔传",
+    "overview": "During the Warring Period, slave girl Chu Qiao survives a deadly hunting game and is drawn into the ruthless power struggles of the Yuwen family. Trained by Yuwen Yue and bonded with Prince Yan Xun, she faces betrayal and war. As Yan Xun becomes consumed by revenge, Chu Qiao forges her own path, rising as a military strategist and fighting to end slavery.",
+    "poster": "https://image.tmdb.org/t/p/w500/ryD5pRIG4YCcRhd0imRu3A2XZ18.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/ryD5pRIG4YCcRhd0imRu3A2XZ18.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/no8e871eeA9RJDFxvuQqSnwrPMZ.jpg",
+    "rating": 7.6,
+    "voteCount": 235,
+    "firstAired": "2017-06-05",
+    "year": "2017",
     "genreIds": [
       18
     ],
-    "popularity": 12.7062,
+    "popularity": 14.4434,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Drama"
+    ]
+  },
+  {
+    "id": 233194,
+    "title": "Only for Love",
+    "originalTitle": "以爱为营",
+    "overview": "Zheng Shuyi, a reporter who excels at her job and is determined to land a front-page story, has tried very hard to earn an exclusive interview with top financial executive Shi Yan. Their love story then blossoms due to a mistake. Zheng Shuyi has written numerous reports through her in-depth research of various industries while Shi Yan is constantly looking for socially responsible start-ups to invest in as he hopes to give back to society as much as he can. Shi Yan finds that Zheng Shuyi's opinions conveyed through her reports coincide with his own, so he agrees to let her write a series of reports on their company. The two eventually open up new opportunities in their career and also find love.",
+    "poster": "https://image.tmdb.org/t/p/w500/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tchhr4PIgdILmgUqbfm2fbi9b26.jpg",
+    "rating": 8.1,
+    "voteCount": 74,
+    "firstAired": "2023-11-03",
+    "year": "2023",
+    "genreIds": [
+      18,
+      35
+    ],
+    "popularity": 13.8057,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 106841,
+    "title": "Blossoms Shanghai",
+    "originalTitle": "繁花",
+    "overview": "Set against the backdrop of massive economic growth in the 1990s, the story follows A Bao, a self-made millionaire and his journey from being a young opportunist with a troubled past to accumulating dazzling wealth in the city of Shanghai. It also follows his entanglement with four women who represent the pursuits of his life: adventure, honour, love and innocence.",
+    "poster": "https://image.tmdb.org/t/p/w500/pcL4VKmit4MI9QEzquRm5h4RrNw.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/pcL4VKmit4MI9QEzquRm5h4RrNw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3J8HmgR16MKX2iT71mB4EIDdV2x.jpg",
+    "rating": 8.6,
+    "voteCount": 66,
+    "firstAired": "2023-12-27",
+    "year": "2023",
+    "genreIds": [
+      18
+    ],
+    "popularity": 12.139,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 204541,
+    "title": "Three-Body",
+    "originalTitle": "三体",
+    "overview": "Nanotechnology researcher Wang Miao is taken to the Joint Operations Center by police officer Shi Qiang, who's investigating the mysterious suicide wave among scientists worldwide.  He is recruited to sneak into an organization called the Frontiers of Science to help the investigation. When Wang Miao is contacted by the leader of the organization, Shen Yufei, she introduces him to a sophisticated VR video game called Three-Body, but soon he discovers that it's more than just a game.",
+    "poster": "https://image.tmdb.org/t/p/w500/buXHm2shttFRQIBsCFlv5L2TmKh.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/buXHm2shttFRQIBsCFlv5L2TmKh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zxfBtHz5UmSTfIEC4O4GngyjHwa.jpg",
+    "rating": 7.8,
+    "voteCount": 260,
+    "firstAired": "2023-01-15",
+    "year": "2023",
+    "genreIds": [
+      18,
+      9648,
+      10765
+    ],
+    "popularity": 14.5761,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 130368,
+    "title": "Love Between Fairy and Devil",
+    "originalTitle": "苍兰诀",
+    "overview": "When a low-ranked fairy accidentally resurrects a powerful demon, their fates become cosmically entangled as the world is thrown into turmoil.",
+    "poster": "https://image.tmdb.org/t/p/w500/mNgUuTGkOj19Z09zKa76bE6J5Di.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/mNgUuTGkOj19Z09zKa76bE6J5Di.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pECcUE53TjkrR2VsAgF7JICzH7k.jpg",
+    "rating": 8.3,
+    "voteCount": 190,
+    "firstAired": "2022-08-07",
+    "year": "2022",
+    "genreIds": [
+      18,
+      10765
+    ],
+    "popularity": 13.917,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 90761,
+    "title": "The Untamed",
+    "originalTitle": "陈情令",
+    "overview": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past.",
+    "poster": "https://image.tmdb.org/t/p/w500/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ampkwvfwO7o5YMwYAVPKx1PLDaB.jpg",
+    "rating": 8.7,
+    "voteCount": 190,
+    "firstAired": "2019-06-27",
+    "year": "2019",
+    "genreIds": [
+      10759,
+      18,
+      9648
+    ],
+    "popularity": 15.5024,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Action & Adventure",
+      "Drama",
+      "Mystery"
+    ]
+  },
+  {
+    "id": 71194,
+    "title": "The King's Avatar",
+    "originalTitle": "全职高手",
+    "overview": "In the multiplayer online game Glory, Ye Xiu is regarded as a textbook and a top-tier pro-player. However, due to a myriad of reasons, he is kicked from the team. After leaving the pro scene, he finds work in an Internet Cafe as a manager. When Glory launches its tenth server, he throws himself in to the game once more. Possessing ten years of experience, the memories of his past, and an incomplete, self-made weapon, his return along the road to the summit begins!",
+    "poster": "https://image.tmdb.org/t/p/w500/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1BUHrtSTcDq3Bl3gu3W9b1EacCq.jpg",
+    "rating": 7.6,
+    "voteCount": 65,
+    "firstAired": "2017-04-07",
+    "year": "2017",
+    "genreIds": [
+      16,
+      10759
+    ],
+    "popularity": 12.7155,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Animation",
+      "Action & Adventure"
+    ]
+  },
+  {
+    "id": 262928,
+    "title": "Love in the Clouds",
+    "originalTitle": "入青云",
+    "overview": "At the annual Qingyun Conference in the Hexu Six Realms, Ji Bozai, a warrior from the Jixing Abyss with a past as a convict, defeated Ming Yi, the cold warrior goddess who had reigned supreme for seven consecutive years. Overnight, Ji Bozai became the hottest new star in Jixing Abyss. Meanwhile, Ming Yi, hiding her true identity, disguised herself as a dancer to get close to Ji Bozai. Under their carefully crafted personas, the two engaged in a thrilling dance of deception and attraction, fighting for justice and fairness, and ultimately found a deep and moving love.",
+    "poster": "https://image.tmdb.org/t/p/w500/1eOek63acPohNgvXog4uYnJT6fh.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/1eOek63acPohNgvXog4uYnJT6fh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/lAJCsUD3f6KhwdtbnevSAI1E9EU.jpg",
+    "rating": 8.9,
+    "voteCount": 57,
+    "firstAired": "2025-10-08",
+    "year": "2025",
+    "genreIds": [
+      18,
+      10765,
+      35
+    ],
+    "popularity": 13.8492,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Sci-Fi & Fantasy",
+      "Comedy"
     ]
   },
   {
@@ -724,7 +924,7 @@
       18,
       9648
     ],
-    "popularity": 13.4792,
+    "popularity": 13.6682,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -736,179 +936,145 @@
     ]
   },
   {
-    "id": 204541,
-    "title": "Three-Body",
-    "originalTitle": "三体",
-    "overview": "Nanotechnology researcher Wang Miao is taken to the Joint Operations Center by police officer Shi Qiang, who's investigating the mysterious suicide wave among scientists worldwide.  He is recruited to sneak into an organization called the Frontiers of Science to help the investigation. When Wang Miao is contacted by the leader of the organization, Shen Yufei, she introduces him to a sophisticated VR video game called Three-Body, but soon he discovers that it's more than just a game.",
-    "poster": "https://image.tmdb.org/t/p/w500/buXHm2shttFRQIBsCFlv5L2TmKh.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/buXHm2shttFRQIBsCFlv5L2TmKh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/zxfBtHz5UmSTfIEC4O4GngyjHwa.jpg",
-    "rating": 7.8,
-    "voteCount": 260,
-    "firstAired": "2023-01-15",
-    "year": "2023",
+    "id": 80732,
+    "title": "The Founder of Diabolism",
+    "originalTitle": "魔道祖师",
+    "overview": "A feared outlaw is reborn in another’s body and joins an old rival to unravel ghostly mysteries—and maybe his own past.",
+    "poster": "https://image.tmdb.org/t/p/w500/atEXUa6I6w7IZ1TWKFloysoL4hS.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/atEXUa6I6w7IZ1TWKFloysoL4hS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/mDIMt1vr7hcZRlcUz5hHY2q2M6r.jpg",
+    "rating": 8.3,
+    "voteCount": 63,
+    "firstAired": "2018-07-09",
+    "year": "2018",
     "genreIds": [
-      18,
-      9648,
-      10765
+      16,
+      10765,
+      10759
     ],
-    "popularity": 13.8097,
+    "popularity": 12.2517,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Drama",
-      "Mystery",
-      "Sci-Fi & Fantasy"
+      "Animation",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
     ]
   },
   {
-    "id": 13923,
-    "title": "Journey to the West",
-    "originalTitle": "西游记",
-    "overview": "Journey to the West is a Chinese television series adapted from the classical novel of the same title. The series was first broadcast on CCTV in China on 1 October 1986. The series became an instant classic in China and is still being praised as the best and most authentic interpretation of the novel. Unadapted portions of the original story were later covered in the second season, which was released in 1999.",
-    "poster": "https://image.tmdb.org/t/p/w500/XQHP9xEE1yEnvPpAQLSkjS6aKy.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/XQHP9xEE1yEnvPpAQLSkjS6aKy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/vbl5Spyx3vEkxvtAVFYji6Z0Z7v.jpg",
-    "rating": 8.4,
-    "voteCount": 67,
-    "firstAired": "1986-02-09",
-    "year": "1986",
+    "id": 252640,
+    "title": "Legend of Zang Hai",
+    "originalTitle": "藏海传",
+    "overview": "\"Legend of Zang Hai\" follows the son of Imperial Astronomer Kuai Duo. Consumed by vengeance, he spends a decade honing his skills. Assuming the name Zang Hai, he ventures into the capital to uncover the truth, avenge his family, and restore justice.",
+    "poster": "https://image.tmdb.org/t/p/w500/6Nn2qwv2GrQ1cHkrgwCeSdEbbw8.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/6Nn2qwv2GrQ1cHkrgwCeSdEbbw8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1SLimeCtDZhk9CCKj4qr435yvPT.jpg",
+    "rating": 7,
+    "voteCount": 73,
+    "firstAired": "2025-05-18",
+    "year": "2025",
     "genreIds": [
-      10759,
       18
     ],
-    "popularity": 13.0152,
+    "popularity": 13.3694,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Action & Adventure",
       "Drama"
     ]
   },
   {
-    "id": 130368,
-    "title": "Love Between Fairy and Devil",
-    "originalTitle": "苍兰诀",
-    "overview": "When a low-ranked fairy accidentally resurrects a powerful demon, their fates become cosmically entangled as the world is thrown into turmoil.",
-    "poster": "https://image.tmdb.org/t/p/w500/mNgUuTGkOj19Z09zKa76bE6J5Di.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/mNgUuTGkOj19Z09zKa76bE6J5Di.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/pECcUE53TjkrR2VsAgF7JICzH7k.jpg",
-    "rating": 8.3,
-    "voteCount": 190,
-    "firstAired": "2022-08-07",
-    "year": "2022",
+    "id": 95486,
+    "title": "Falling Into Your Smile",
+    "originalTitle": "你微笑时很美",
+    "overview": "After joining an all-male e-sports team, an amateur gamer tests her skills and leads her team to the world championships.",
+    "poster": "https://image.tmdb.org/t/p/w500/tUZIA55rA44TazA11urdbHRtYJK.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/tUZIA55rA44TazA11urdbHRtYJK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/l3QyCntq6m4E7WTCLsq4DC7NLW1.jpg",
+    "rating": 7.9,
+    "voteCount": 113,
+    "firstAired": "2021-06-23",
+    "year": "2021",
     "genreIds": [
-      18,
-      10765
+      35,
+      18
     ],
-    "popularity": 14.7089,
+    "popularity": 12.1307,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Drama",
-      "Sci-Fi & Fantasy"
+      "Comedy",
+      "Drama"
     ]
   },
   {
-    "id": 233194,
-    "title": "Only for Love",
-    "originalTitle": "以爱为营",
-    "overview": "Zheng Shuyi, a reporter who excels at her job and is determined to land a front-page story, has tried very hard to earn an exclusive interview with top financial executive Shi Yan. Their love story then blossoms due to a mistake. Zheng Shuyi has written numerous reports through her in-depth research of various industries while Shi Yan is constantly looking for socially responsible start-ups to invest in as he hopes to give back to society as much as he can. Shi Yan finds that Zheng Shuyi's opinions conveyed through her reports coincide with his own, so he agrees to let her write a series of reports on their company. The two eventually open up new opportunities in their career and also find love.",
-    "poster": "https://image.tmdb.org/t/p/w500/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/aSDZcX0FIJJRMNiL7n9J39LyK46.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/tchhr4PIgdILmgUqbfm2fbi9b26.jpg",
-    "rating": 8.1,
-    "voteCount": 74,
-    "firstAired": "2023-11-03",
-    "year": "2023",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 12.1617,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 272059,
-    "title": "TO BE HERO X",
-    "originalTitle": "凸变英雄X",
-    "overview": "In a world full of brilliant heroes, it’s the trust of fans that turns heroes into superheroes. If a hero loses the people’s trust, they lose their special abilities. Trust value is collected, quantified, and used to determine a hero’s ranking, displayed on their wrist. Every two years, the top heroes go to a tournament to fight, determine new trust values, and earn their rankings.",
-    "poster": "https://image.tmdb.org/t/p/w500/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/4b0oKiGtlwX19b0y6tQQC1ea0o5.jpg",
-    "rating": 8.6,
-    "voteCount": 150,
-    "firstAired": "2025-04-06",
-    "year": "2025",
+    "id": 73321,
+    "title": "The King of Fighters: Destiny",
+    "originalTitle": "拳皇命运",
+    "overview": "An animated tie-in for the video games The King of Fighters: World and The King of Fighters: Destiny.",
+    "poster": "https://image.tmdb.org/t/p/w500/mVwa7oI2MpPBChR6QAArAK4zXmk.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/mVwa7oI2MpPBChR6QAArAK4zXmk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kSZhsZEbUAw0ezXUYX3DzEUjfnX.jpg",
+    "rating": 7.7,
+    "voteCount": 647,
+    "firstAired": "2017-08-03",
+    "year": "2017",
     "genreIds": [
       16,
-      10759,
-      10765
+      10759
     ],
-    "popularity": 12.3825,
+    "popularity": 10.974,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Animation",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
+      "Action & Adventure"
     ]
   },
   {
-    "id": 262928,
-    "title": "Love in the Clouds",
-    "originalTitle": "入青云",
-    "overview": "At the annual Qingyun Conference in the Hexu Six Realms, Ji Bozai, a warrior from the Jixing Abyss with a past as a convict, defeated Ming Yi, the cold warrior goddess who had reigned supreme for seven consecutive years. Overnight, Ji Bozai became the hottest new star in Jixing Abyss. Meanwhile, Ming Yi, hiding her true identity, disguised herself as a dancer to get close to Ji Bozai. Under their carefully crafted personas, the two engaged in a thrilling dance of deception and attraction, fighting for justice and fairness, and ultimately found a deep and moving love.",
-    "poster": "https://image.tmdb.org/t/p/w500/1eOek63acPohNgvXog4uYnJT6fh.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/1eOek63acPohNgvXog4uYnJT6fh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/lAJCsUD3f6KhwdtbnevSAI1E9EU.jpg",
-    "rating": 8.9,
-    "voteCount": 57,
-    "firstAired": "2025-10-08",
+    "id": 220269,
+    "title": "The Prisoner of Beauty",
+    "originalTitle": "折腰",
+    "overview": "Xiao Qiao, a clever girl from the Qiao family, marries Wei Shao, the brave and kind master of the Wei family. Despite initial wariness due to ancestral grievances, Xiao Qiao and Wei Shao navigate their relationship with humor and determination. As they face challenges together, they come to appreciate each other's qualities through their warm daily life, intertwined with family and national affairs, and work to restore peace and resolve conflicts.",
+    "poster": "https://image.tmdb.org/t/p/w500/mXbZ5aH4uhao6Dpd884USvATMfo.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/mXbZ5aH4uhao6Dpd884USvATMfo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hew9LSQW4wk63aN1Z7cEBTISL9B.jpg",
+    "rating": 8.8,
+    "voteCount": 60,
+    "firstAired": "2025-05-13",
     "year": "2025",
     "genreIds": [
-      18,
-      10765,
-      35
+      18
     ],
-    "popularity": 12.6459,
+    "popularity": 11.6477,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Drama",
-      "Sci-Fi & Fantasy",
-      "Comedy"
+      "Drama"
     ]
   },
   {
-    "id": 90761,
-    "title": "The Untamed",
-    "originalTitle": "陈情令",
-    "overview": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past.",
-    "poster": "https://image.tmdb.org/t/p/w500/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/8TZbpPpLQVS2i7P7yUVhrFlFsmW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/ampkwvfwO7o5YMwYAVPKx1PLDaB.jpg",
-    "rating": 8.7,
-    "voteCount": 190,
-    "firstAired": "2019-06-27",
-    "year": "2019",
+    "id": 66776,
+    "title": "Love O2O",
+    "originalTitle": "微微一笑很倾城",
+    "overview": "When campus heartthrob and gaming genius Xiao Nai spots Bei Weiwei dominating a guild battle with unmatched skill and calm, he’s smitten. Determined to win her heart, Xiao Nai pursues her both online and offline, leading to a charming, slow-burn romance between two brilliant minds.",
+    "poster": "https://image.tmdb.org/t/p/w500/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/nGiSkbf77sHfLVsp0UkPSoH89hy.jpg",
+    "rating": 6.8,
+    "voteCount": 104,
+    "firstAired": "2016-08-22",
+    "year": "2016",
     "genreIds": [
-      10759,
       18,
-      9648
+      35
     ],
-    "popularity": 12.5167,
+    "popularity": 11.4804,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Action & Adventure",
       "Drama",
-      "Mystery"
+      "Comedy"
     ]
   },
   {
@@ -926,7 +1092,7 @@
     "genreIds": [
       18
     ],
-    "popularity": 11.6454,
+    "popularity": 11.341,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -949,7 +1115,7 @@
       18,
       10751
     ],
-    "popularity": 11.7274,
+    "popularity": 11.3776,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -958,145 +1124,53 @@
     ]
   },
   {
-    "id": 95486,
-    "title": "Falling Into Your Smile",
-    "originalTitle": "你微笑时很美",
-    "overview": "After joining an all-male e-sports team, an amateur gamer tests her skills and leads her team to the world championships.",
-    "poster": "https://image.tmdb.org/t/p/w500/tUZIA55rA44TazA11urdbHRtYJK.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/tUZIA55rA44TazA11urdbHRtYJK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/l3QyCntq6m4E7WTCLsq4DC7NLW1.jpg",
-    "rating": 7.9,
-    "voteCount": 113,
-    "firstAired": "2021-06-23",
-    "year": "2021",
+    "id": 5953,
+    "title": "The Legend of Bruce Lee",
+    "originalTitle": "李小龍傳奇",
+    "overview": "The story of the legendary martial arts icon Bruce Lee following him from Hong Kong to America and back again, leading up to his tragic death at the age of 32.",
+    "poster": "https://image.tmdb.org/t/p/w500/t79JopFvZUhg2jaWB6ojIuMgKDz.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/t79JopFvZUhg2jaWB6ojIuMgKDz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/58LNeH9zfySWvyURYPkufOSDClk.jpg",
+    "rating": 7.2,
+    "voteCount": 59,
+    "firstAired": "2008-10-04",
+    "year": "2008",
     "genreIds": [
-      35,
+      10759,
       18
     ],
-    "popularity": 10.5802,
+    "popularity": 10.956,
     "language": "zh",
     "country": "CN",
     "genres": [
-      "Comedy",
+      "Action & Adventure",
       "Drama"
     ]
   },
   {
-    "id": 71194,
-    "title": "The King's Avatar",
-    "originalTitle": "全职高手",
-    "overview": "In the multiplayer online game Glory, Ye Xiu is regarded as a textbook and a top-tier pro-player. However, due to a myriad of reasons, he is kicked from the team. After leaving the pro scene, he finds work in an Internet Cafe as a manager. When Glory launches its tenth server, he throws himself in to the game once more. Possessing ten years of experience, the memories of his past, and an incomplete, self-made weapon, his return along the road to the summit begins!",
-    "poster": "https://image.tmdb.org/t/p/w500/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/rVEAM1xYLnvNRi8xeUnJCnLERIN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1BUHrtSTcDq3Bl3gu3W9b1EacCq.jpg",
-    "rating": 7.6,
-    "voteCount": 65,
-    "firstAired": "2017-04-07",
-    "year": "2017",
-    "genreIds": [
-      16,
-      10759
-    ],
-    "popularity": 11.3589,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Action & Adventure"
-    ]
-  },
-  {
-    "id": 106841,
-    "title": "Blossoms Shanghai",
-    "originalTitle": "繁花",
-    "overview": "Set against the backdrop of massive economic growth in the 1990s, the story follows A Bao, a self-made millionaire and his journey from being a young opportunist with a troubled past to accumulating dazzling wealth in the city of Shanghai. It also follows his entanglement with four women who represent the pursuits of his life: adventure, honour, love and innocence.",
-    "poster": "https://image.tmdb.org/t/p/w500/pcL4VKmit4MI9QEzquRm5h4RrNw.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/pcL4VKmit4MI9QEzquRm5h4RrNw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/3J8HmgR16MKX2iT71mB4EIDdV2x.jpg",
-    "rating": 8.6,
-    "voteCount": 66,
-    "firstAired": "2023-12-27",
-    "year": "2023",
-    "genreIds": [
-      18
-    ],
-    "popularity": 11.3615,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 82817,
-    "title": "Go Go Squid!",
-    "originalTitle": "亲爱的，热爱的",
-    "overview": "Tong Nian is a genius 19-year-old student with high IQ and low EQ, who is also a famous anime cosplay person and sings well. She’s falls in love at first sight with Han Shang Yan, who is a game genius in the e-sports world and never pays attention to the girls.",
-    "poster": "https://image.tmdb.org/t/p/w500/6dymOCbSvn1Y539hOwRTVcPV7mx.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/6dymOCbSvn1Y539hOwRTVcPV7mx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uRoJOzn3K7cEwyjsQdkQ9Is9Ikb.jpg",
+    "id": 8757,
+    "title": "Chinese Paladin",
+    "originalTitle": "仙剑奇侠传",
+    "overview": "Li Xiaoyao journeys to Dream Island to find a cure for his sick aunt, where he falls in love with Zhao Ling’er and marries her. After losing his memory in an attack, he forgets Ling’er and returns home with her. As she tries to win back his love, Xiaoyao embarks on a quest to find her when she mysteriously disappears, uncovering hidden secrets along the way.",
+    "poster": "https://image.tmdb.org/t/p/w500/cXD8LFCtO0kcC3Vmc3UIkBJaExf.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/cXD8LFCtO0kcC3Vmc3UIkBJaExf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uPfgVqv8VRvZa37aRbwERrlBWaM.jpg",
     "rating": 8,
-    "voteCount": 174,
-    "firstAired": "2019-07-09",
-    "year": "2019",
-    "genreIds": [
-      18
-    ],
-    "popularity": 10.5741,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 252640,
-    "title": "Legend of Zang Hai",
-    "originalTitle": "藏海传",
-    "overview": "\"Legend of Zang Hai\" follows the son of Imperial Astronomer Kuai Duo. Consumed by vengeance, he spends a decade honing his skills. Assuming the name Zang Hai, he ventures into the capital to uncover the truth, avenge his family, and restore justice.",
-    "poster": "https://image.tmdb.org/t/p/w500/6Nn2qwv2GrQ1cHkrgwCeSdEbbw8.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/6Nn2qwv2GrQ1cHkrgwCeSdEbbw8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1SLimeCtDZhk9CCKj4qr435yvPT.jpg",
-    "rating": 7,
-    "voteCount": 73,
-    "firstAired": "2025-05-18",
-    "year": "2025",
-    "genreIds": [
-      18
-    ],
-    "popularity": 10.6384,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 119362,
-    "title": "Word of Honor",
-    "originalTitle": "山河令",
-    "overview": "A disillusioned leader of assassins sets out for the martial arts world, where he encounters a bosom friend and becomes entangled in a conspiracy.",
-    "poster": "https://image.tmdb.org/t/p/w500/MJB0y6vdDAOCDZotqWPxXfEzG5.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/MJB0y6vdDAOCDZotqWPxXfEzG5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/xWBD0BqiPsmXBZNeT6UMCMdMXvX.jpg",
-    "rating": 8,
-    "voteCount": 61,
-    "firstAired": "2021-02-22",
-    "year": "2021",
+    "voteCount": 50,
+    "firstAired": "2005-01-24",
+    "year": "2005",
     "genreIds": [
       18,
       10759,
-      10765,
-      9648
+      10765
     ],
-    "popularity": 9.7651,
+    "popularity": 9.4145,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Drama",
       "Action & Adventure",
-      "Sci-Fi & Fantasy",
-      "Mystery"
+      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -1115,85 +1189,11 @@
       35,
       18
     ],
-    "popularity": 11.0868,
+    "popularity": 11.0788,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Comedy",
-      "Drama"
-    ]
-  },
-  {
-    "id": 107329,
-    "title": "Go Ahead",
-    "originalTitle": "以家人之名",
-    "overview": "Three school students develop a sibling-like bond. But could the pressures of adulthood deepen – or shatter – their relationships?",
-    "poster": "https://image.tmdb.org/t/p/w500/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
-    "rating": 8.4,
-    "voteCount": 217,
-    "firstAired": "2020-08-10",
-    "year": "2020",
-    "genreIds": [
-      18,
-      10751,
-      35
-    ],
-    "popularity": 10.1938,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Family",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 292035,
-    "title": "Revenged Love",
-    "originalTitle": "逆爱",
-    "overview": "After Wu Suo-wei's girlfriend dumps him, he decides to get revenge by seducing her new boyfriend, Chi Cheng! It started as a game, but falling in love was never part of the plan.",
-    "poster": "https://image.tmdb.org/t/p/w500/kJTSJ6X9zjL4nYM8Oje21sTuoOZ.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/kJTSJ6X9zjL4nYM8Oje21sTuoOZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/aKvbFRFOzbaMB59575O5vUVaFyr.jpg",
-    "rating": 8.4,
-    "voteCount": 81,
-    "firstAired": "2025-06-16",
-    "year": "2025",
-    "genreIds": [
-      18,
-      10759
-    ],
-    "popularity": 10.3931,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Action & Adventure"
-    ]
-  },
-  {
-    "id": 91470,
-    "title": "The King's Avatar",
-    "originalTitle": "全职高手",
-    "overview": "When an elite gamer is forced out of his professional team, he becomes a manager of an Internet café and reinvents himself to return to online glory.",
-    "poster": "https://image.tmdb.org/t/p/w500/kmSxnAQ0YeQKh3Rm2VwqKZhkTt6.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/kmSxnAQ0YeQKh3Rm2VwqKZhkTt6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/4MyeRdxLa4uXk2TNAZSKFzx8US7.jpg",
-    "rating": 7.9,
-    "voteCount": 63,
-    "firstAired": "2019-07-24",
-    "year": "2019",
-    "genreIds": [
-      10759,
-      18
-    ],
-    "popularity": 9.0912,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Action & Adventure",
       "Drama"
     ]
   },
@@ -1214,183 +1214,13 @@
       18,
       9648
     ],
-    "popularity": 9.5821,
+    "popularity": 10.2578,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Crime",
       "Drama",
       "Mystery"
-    ]
-  },
-  {
-    "id": 66776,
-    "title": "Love O2O",
-    "originalTitle": "微微一笑很倾城",
-    "overview": "When campus heartthrob and gaming genius Xiao Nai spots Bei Weiwei dominating a guild battle with unmatched skill and calm, he’s smitten. Determined to win her heart, Xiao Nai pursues her both online and offline, leading to a charming, slow-burn romance between two brilliant minds.",
-    "poster": "https://image.tmdb.org/t/p/w500/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/zqXrBP6CRAX5FkAszdTWWHOb2bY.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/nGiSkbf77sHfLVsp0UkPSoH89hy.jpg",
-    "rating": 6.8,
-    "voteCount": 104,
-    "firstAired": "2016-08-22",
-    "year": "2016",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 9.6412,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 80732,
-    "title": "The Founder of Diabolism",
-    "originalTitle": "魔道祖师",
-    "overview": "A feared outlaw is reborn in another’s body and joins an old rival to unravel ghostly mysteries—and maybe his own past.",
-    "poster": "https://image.tmdb.org/t/p/w500/atEXUa6I6w7IZ1TWKFloysoL4hS.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/atEXUa6I6w7IZ1TWKFloysoL4hS.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/mDIMt1vr7hcZRlcUz5hHY2q2M6r.jpg",
-    "rating": 8.3,
-    "voteCount": 63,
-    "firstAired": "2018-07-09",
-    "year": "2018",
-    "genreIds": [
-      16,
-      10765,
-      10759
-    ],
-    "popularity": 10.0795,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Sci-Fi & Fantasy",
-      "Action & Adventure"
-    ]
-  },
-  {
-    "id": 73321,
-    "title": "The King of Fighters: Destiny",
-    "originalTitle": "拳皇命运",
-    "overview": "An animated tie-in for the video games The King of Fighters: World and The King of Fighters: Destiny.",
-    "poster": "https://image.tmdb.org/t/p/w500/mVwa7oI2MpPBChR6QAArAK4zXmk.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/mVwa7oI2MpPBChR6QAArAK4zXmk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kSZhsZEbUAw0ezXUYX3DzEUjfnX.jpg",
-    "rating": 7.7,
-    "voteCount": 647,
-    "firstAired": "2017-08-03",
-    "year": "2017",
-    "genreIds": [
-      16,
-      10759
-    ],
-    "popularity": 9.6017,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Action & Adventure"
-    ]
-  },
-  {
-    "id": 5953,
-    "title": "The Legend of Bruce Lee",
-    "originalTitle": "李小龍傳奇",
-    "overview": "The story of the legendary martial arts icon Bruce Lee following him from Hong Kong to America and back again, leading up to his tragic death at the age of 32.",
-    "poster": "https://image.tmdb.org/t/p/w500/t79JopFvZUhg2jaWB6ojIuMgKDz.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/t79JopFvZUhg2jaWB6ojIuMgKDz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/58LNeH9zfySWvyURYPkufOSDClk.jpg",
-    "rating": 7.2,
-    "voteCount": 59,
-    "firstAired": "2008-10-04",
-    "year": "2008",
-    "genreIds": [
-      10759,
-      18
-    ],
-    "popularity": 9.8399,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Action & Adventure",
-      "Drama"
-    ]
-  },
-  {
-    "id": 256128,
-    "title": "The Best Thing",
-    "originalTitle": "爱你",
-    "overview": "Suffering from insomnia and migraines, Shen Xifan consults a traditional Chinese medicine doctor, He Suye. As their lives intersect, an unexpected romance blossoms.",
-    "poster": "https://image.tmdb.org/t/p/w500/okQHEWYmmVDLfxAsT8UBJeTMPIi.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/okQHEWYmmVDLfxAsT8UBJeTMPIi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/rFnuaqPvuELiAdedkxiS8oDMNTQ.jpg",
-    "rating": 8,
-    "voteCount": 68,
-    "firstAired": "2025-02-25",
-    "year": "2025",
-    "genreIds": [
-      18
-    ],
-    "popularity": 9.8079,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 228547,
-    "title": "When I Fly Towards You",
-    "originalTitle": "当我飞奔向你",
-    "overview": "Set off by a sweet chance encounter, 16-year-old Su Zaizai finds herself helplessly drawn to Zhang Lurang — her smart, charming yet distant schoolmate.",
-    "poster": "https://image.tmdb.org/t/p/w500/rKYfqAH0GeXaEet5NdTTs16cjvw.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/rKYfqAH0GeXaEet5NdTTs16cjvw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/3nWfjIBUyYUCABI7Fsl1AhNhDAr.jpg",
-    "rating": 8.8,
-    "voteCount": 126,
-    "firstAired": "2023-06-13",
-    "year": "2023",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 8.8565,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 8757,
-    "title": "Chinese Paladin",
-    "originalTitle": "仙剑奇侠传",
-    "overview": "Li Xiaoyao journeys to Dream Island to find a cure for his sick aunt, where he falls in love with Zhao Ling’er and marries her. After losing his memory in an attack, he forgets Ling’er and returns home with her. As she tries to win back his love, Xiaoyao embarks on a quest to find her when she mysteriously disappears, uncovering hidden secrets along the way.",
-    "poster": "https://image.tmdb.org/t/p/w500/cXD8LFCtO0kcC3Vmc3UIkBJaExf.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/cXD8LFCtO0kcC3Vmc3UIkBJaExf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uPfgVqv8VRvZa37aRbwERrlBWaM.jpg",
-    "rating": 8,
-    "voteCount": 50,
-    "firstAired": "2005-01-24",
-    "year": "2005",
-    "genreIds": [
-      18,
-      10759,
-      10765
-    ],
-    "popularity": 9.0284,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
     ]
   },
   {
@@ -1402,19 +1232,165 @@
     "posterSmall": "https://image.tmdb.org/t/p/w185/4psWk1qJZKXlH78DjZUnvXCwSAM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xPzeiPXPpdUJNHAnCZMeFmbxDPc.jpg",
     "rating": 8.1,
-    "voteCount": 87,
+    "voteCount": 88,
     "firstAired": "2020-10-31",
     "year": "2020",
     "genreIds": [
       16,
       10765
     ],
-    "popularity": 8.5378,
+    "popularity": 9.5617,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Animation",
       "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 119362,
+    "title": "Word of Honor",
+    "originalTitle": "山河令",
+    "overview": "A disillusioned leader of assassins sets out for the martial arts world, where he encounters a bosom friend and becomes entangled in a conspiracy.",
+    "poster": "https://image.tmdb.org/t/p/w500/MJB0y6vdDAOCDZotqWPxXfEzG5.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/MJB0y6vdDAOCDZotqWPxXfEzG5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/xWBD0BqiPsmXBZNeT6UMCMdMXvX.jpg",
+    "rating": 8,
+    "voteCount": 61,
+    "firstAired": "2021-02-22",
+    "year": "2021",
+    "genreIds": [
+      18,
+      10759,
+      10765,
+      9648
+    ],
+    "popularity": 10.2414,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy",
+      "Mystery"
+    ]
+  },
+  {
+    "id": 82817,
+    "title": "Go Go Squid!",
+    "originalTitle": "亲爱的，热爱的",
+    "overview": "Tong Nian is a genius 19-year-old student with high IQ and low EQ, who is also a famous anime cosplay person and sings well. She’s falls in love at first sight with Han Shang Yan, who is a game genius in the e-sports world and never pays attention to the girls.",
+    "poster": "https://image.tmdb.org/t/p/w500/6dymOCbSvn1Y539hOwRTVcPV7mx.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/6dymOCbSvn1Y539hOwRTVcPV7mx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uRoJOzn3K7cEwyjsQdkQ9Is9Ikb.jpg",
+    "rating": 8,
+    "voteCount": 174,
+    "firstAired": "2019-07-09",
+    "year": "2019",
+    "genreIds": [
+      18
+    ],
+    "popularity": 9.9724,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 292035,
+    "title": "Revenged Love",
+    "originalTitle": "逆爱",
+    "overview": "After Wu Suo-wei's girlfriend dumps him, he decides to get revenge by seducing her new boyfriend, Chi Cheng! It started as a game, but falling in love was never part of the plan.",
+    "poster": "https://image.tmdb.org/t/p/w500/kJTSJ6X9zjL4nYM8Oje21sTuoOZ.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/kJTSJ6X9zjL4nYM8Oje21sTuoOZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/aKvbFRFOzbaMB59575O5vUVaFyr.jpg",
+    "rating": 8.4,
+    "voteCount": 82,
+    "firstAired": "2025-06-16",
+    "year": "2025",
+    "genreIds": [
+      18,
+      10759
+    ],
+    "popularity": 10.3333,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Action & Adventure"
+    ]
+  },
+  {
+    "id": 256128,
+    "title": "The Best Thing",
+    "originalTitle": "爱你",
+    "overview": "Suffering from insomnia and migraines, Shen Xifan consults a traditional Chinese medicine doctor, He Suye. As their lives intersect, an unexpected romance blossoms.",
+    "poster": "https://image.tmdb.org/t/p/w500/okQHEWYmmVDLfxAsT8UBJeTMPIi.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/okQHEWYmmVDLfxAsT8UBJeTMPIi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rFnuaqPvuELiAdedkxiS8oDMNTQ.jpg",
+    "rating": 8,
+    "voteCount": 69,
+    "firstAired": "2025-02-25",
+    "year": "2025",
+    "genreIds": [
+      18
+    ],
+    "popularity": 10.065,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 228547,
+    "title": "When I Fly Towards You",
+    "originalTitle": "当我飞奔向你",
+    "overview": "Set off by a sweet chance encounter, 16-year-old Su Zaizai finds herself helplessly drawn to Zhang Lurang — her smart, charming yet distant schoolmate.",
+    "poster": "https://image.tmdb.org/t/p/w500/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/mjCChwZcEZ9902tUAG1hWZlfOHm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/3nWfjIBUyYUCABI7Fsl1AhNhDAr.jpg",
+    "rating": 8.8,
+    "voteCount": 126,
+    "firstAired": "2023-06-13",
+    "year": "2023",
+    "genreIds": [
+      18,
+      35
+    ],
+    "popularity": 9.7173,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 107329,
+    "title": "Go Ahead",
+    "originalTitle": "以家人之名",
+    "overview": "Three school students develop a sibling-like bond. But could the pressures of adulthood deepen – or shatter – their relationships?",
+    "poster": "https://image.tmdb.org/t/p/w500/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/i5Gq1jYAx8aHDbKWKMuLiAJF6FF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4jLKnw4No3OoFDZw34E6E3bX1NZ.jpg",
+    "rating": 8.4,
+    "voteCount": 217,
+    "firstAired": "2020-08-10",
+    "year": "2020",
+    "genreIds": [
+      18,
+      10751,
+      35
+    ],
+    "popularity": 8.8241,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Family",
+      "Comedy"
     ]
   },
   {
@@ -1432,7 +1408,53 @@
     "genreIds": [
       18
     ],
-    "popularity": 8.2943,
+    "popularity": 8.5295,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
+    ]
+  },
+  {
+    "id": 91470,
+    "title": "The King's Avatar",
+    "originalTitle": "全职高手",
+    "overview": "When an elite gamer is forced out of his professional team, he becomes a manager of an Internet café and reinvents himself to return to online glory.",
+    "poster": "https://image.tmdb.org/t/p/w500/kmSxnAQ0YeQKh3Rm2VwqKZhkTt6.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/kmSxnAQ0YeQKh3Rm2VwqKZhkTt6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4MyeRdxLa4uXk2TNAZSKFzx8US7.jpg",
+    "rating": 7.9,
+    "voteCount": 63,
+    "firstAired": "2019-07-24",
+    "year": "2019",
+    "genreIds": [
+      10759,
+      18
+    ],
+    "popularity": 8.3736,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Action & Adventure",
+      "Drama"
+    ]
+  },
+  {
+    "id": 117987,
+    "title": "You Are My Hero",
+    "originalTitle": "你是我的城池营垒",
+    "overview": "A story that follows Mi Ka, a new resident at the hospital who meets special ops agent Xing Kelei during an emergency rescue training organized by the SWAT team.",
+    "poster": "https://image.tmdb.org/t/p/w500/2PD3rQ218D4C0cgCNoQvJLAYDRf.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/2PD3rQ218D4C0cgCNoQvJLAYDRf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bVP7mU2bL766SYaCOx669P9YZZ3.jpg",
+    "rating": 8,
+    "voteCount": 140,
+    "firstAired": "2021-03-11",
+    "year": "2021",
+    "genreIds": [
+      18
+    ],
+    "popularity": 7.8432,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1456,7 +1478,7 @@
       18,
       9648
     ],
-    "popularity": 7.4136,
+    "popularity": 8.0854,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1466,25 +1488,77 @@
     ]
   },
   {
-    "id": 117987,
-    "title": "You Are My Hero",
-    "originalTitle": "你是我的城池营垒",
-    "overview": "A story that follows Mi Ka, a new resident at the hospital who meets special ops agent Xing Kelei during an emergency rescue training organized by the SWAT team.",
-    "poster": "https://image.tmdb.org/t/p/w500/2PD3rQ218D4C0cgCNoQvJLAYDRf.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/2PD3rQ218D4C0cgCNoQvJLAYDRf.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/bVP7mU2bL766SYaCOx669P9YZZ3.jpg",
-    "rating": 8,
-    "voteCount": 140,
-    "firstAired": "2021-03-11",
-    "year": "2021",
+    "id": 75387,
+    "title": "A Love So Beautiful",
+    "originalTitle": "致我们单纯的小美好",
+    "overview": "The ups and downs of school, family and growing up test the affection between a budding artist and her handsome but indifferent classmate and neighbor.",
+    "poster": "https://image.tmdb.org/t/p/w500/qVtXjxUziCfBdFVOoTbZM5MhndP.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/qVtXjxUziCfBdFVOoTbZM5MhndP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8HjYmMowFzMAjXeRI6BbjeGIfx5.jpg",
+    "rating": 7.9,
+    "voteCount": 88,
+    "firstAired": "2017-11-09",
+    "year": "2017",
     "genreIds": [
+      35,
       18
     ],
-    "popularity": 7.6255,
+    "popularity": 6.9847,
     "language": "zh",
     "country": "CN",
     "genres": [
+      "Comedy",
       "Drama"
+    ]
+  },
+  {
+    "id": 155441,
+    "title": "Reset",
+    "originalTitle": "开端",
+    "overview": "The lives of a college student and a video game designer are kept being reset after an explosion on a bus. During each reset, they have to work together to find out what the reason for the explosion is. Will these two be able to save themselves and their fellow passengers? Will they be able to close the time-loop?",
+    "poster": "https://image.tmdb.org/t/p/w500/ceAOKLPjGUbCOYtxXK7pQfpVVwb.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/ceAOKLPjGUbCOYtxXK7pQfpVVwb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/c9rbvPGRWtm1RTZGNuxWfPjRAM3.jpg",
+    "rating": 8.1,
+    "voteCount": 133,
+    "firstAired": "2022-01-11",
+    "year": "2022",
+    "genreIds": [
+      18,
+      9648,
+      10765
+    ],
+    "popularity": 6.2502,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 88548,
+    "title": "Put Your Head on My Shoulder",
+    "originalTitle": "致我们暖暖的小时光",
+    "overview": "As Si Tu Mo's graduation is nearing, she is confused about her future plans. Her ordinary days are suddenly shaken up when the genius Physics student Gu Wei Yi appears in her life. The two accidentally end up living together and chaos begins.",
+    "poster": "https://image.tmdb.org/t/p/w500/iuX0TRkczgbkd1tcJD01lvTWQRl.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/iuX0TRkczgbkd1tcJD01lvTWQRl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cXa2nNeXDQXcBdkH82y2AMcpOOK.jpg",
+    "rating": 7.9,
+    "voteCount": 76,
+    "firstAired": "2019-04-10",
+    "year": "2019",
+    "genreIds": [
+      18,
+      35
+    ],
+    "popularity": 7.0444,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Comedy"
     ]
   },
   {
@@ -1504,13 +1578,61 @@
       10765,
       10759
     ],
-    "popularity": 7.0028,
+    "popularity": 6.9111,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Animation",
       "Sci-Fi & Fantasy",
       "Action & Adventure"
+    ]
+  },
+  {
+    "id": 279182,
+    "title": "Super Cube",
+    "originalTitle": "超能立方",
+    "overview": "In an accident, an ordinary boy, Wang Xiaoxiu, obtains a space system called \"Superpower Cube\" from a high-latitude cosmic civilization and gains extraordinary powers. When the school belle, Shen Yao, Wang Xiaoxiu’s longtime crush, confesses her love to him, the delinquent Sun Jun, who also has a crush on her, is provoked. Wang Xiaoxiu resolves the crisis with his wit and extraordinary powers, but it also brings more disasters as a result. Shen Yao is taken to the world of extraordinary beings by a mysterious person, and Wang Xiaoxiu embarks on a journey to rescue her. Fighting in the bizarre universe, he finds the meaning of fairness and justice on the path to becoming a peerless powerhouse.",
+    "poster": "https://image.tmdb.org/t/p/w500/z7d54DhlbPpdojEzXmMFJl7055K.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/z7d54DhlbPpdojEzXmMFJl7055K.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/89qSKhLrJOUhp6xgbqgSTpzblbA.jpg",
+    "rating": 8.1,
+    "voteCount": 97,
+    "firstAired": "2025-03-21",
+    "year": "2025",
+    "genreIds": [
+      16,
+      10759,
+      10765
+    ],
+    "popularity": 6.1845,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Animation",
+      "Action & Adventure",
+      "Sci-Fi & Fantasy"
+    ]
+  },
+  {
+    "id": 87299,
+    "title": "I Hear You",
+    "originalTitle": "最动听的事",
+    "overview": "Bei Er Duo, a girl from an ordinary family, dreams about studying in Japan to be a professional voice actor. However, her mother wants her to marry rich whilst she is young, leading to continuous blind dates which irritate Bei Er Duo. In her desperation to raise funds for studying overseas as well as helping her best friend Tang Li out of a crisis, Bei Er Duo joins a couple reality program, encountering top violin maker Ye Shu Wei.",
+    "poster": "https://image.tmdb.org/t/p/w500/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5BuVAlwQiLHVqTWITHxaLmp2leB.jpg",
+    "rating": 7.7,
+    "voteCount": 68,
+    "firstAired": "2019-01-28",
+    "year": "2019",
+    "genreIds": [
+      18
+    ],
+    "popularity": 5.435,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama"
     ]
   },
   {
@@ -1531,7 +1653,7 @@
       10765,
       35
     ],
-    "popularity": 6.3221,
+    "popularity": 5.9822,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1542,103 +1664,29 @@
     ]
   },
   {
-    "id": 155441,
-    "title": "Reset",
-    "originalTitle": "开端",
-    "overview": "The lives of a college student and a video game designer are kept being reset after an explosion on a bus. During each reset, they have to work together to find out what the reason for the explosion is. Will these two be able to save themselves and their fellow passengers? Will they be able to close the time-loop?",
-    "poster": "https://image.tmdb.org/t/p/w500/ceAOKLPjGUbCOYtxXK7pQfpVVwb.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/ceAOKLPjGUbCOYtxXK7pQfpVVwb.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/c9rbvPGRWtm1RTZGNuxWfPjRAM3.jpg",
-    "rating": 8.1,
-    "voteCount": 133,
-    "firstAired": "2022-01-11",
-    "year": "2022",
+    "id": 81494,
+    "title": "Accidentally in Love",
+    "originalTitle": "惹上冷殿下",
+    "overview": "When Situ Feng decides to go back to school, he becomes the center of attention as fans, classmates and the media follow his every move. He meets Chen Qingqing, an ordinary student with a dual personality.",
+    "poster": "https://image.tmdb.org/t/p/w500/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wN1N9YT9BPdpjpp9BTYW1kyjLWG.jpg",
+    "rating": 7.7,
+    "voteCount": 71,
+    "firstAired": "2018-08-08",
+    "year": "2018",
     "genreIds": [
       18,
-      9648,
-      10765
-    ],
-    "popularity": 6.2177,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Mystery",
-      "Sci-Fi & Fantasy"
-    ]
-  },
-  {
-    "id": 279182,
-    "title": "Super Cube",
-    "originalTitle": "超能立方",
-    "overview": "In an accident, an ordinary boy, Wang Xiaoxiu, obtains a space system called \"Superpower Cube\" from a high-latitude cosmic civilization and gains extraordinary powers. When the school belle, Shen Yao, Wang Xiaoxiu’s longtime crush, confesses her love to him, the delinquent Sun Jun, who also has a crush on her, is provoked. Wang Xiaoxiu resolves the crisis with his wit and extraordinary powers, but it also brings more disasters as a result. Shen Yao is taken to the world of extraordinary beings by a mysterious person, and Wang Xiaoxiu embarks on a journey to rescue her. Fighting in the bizarre universe, he finds the meaning of fairness and justice on the path to becoming a peerless powerhouse.",
-    "poster": "https://image.tmdb.org/t/p/w500/z7d54DhlbPpdojEzXmMFJl7055K.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/z7d54DhlbPpdojEzXmMFJl7055K.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/89qSKhLrJOUhp6xgbqgSTpzblbA.jpg",
-    "rating": 8.1,
-    "voteCount": 97,
-    "firstAired": "2025-03-21",
-    "year": "2025",
-    "genreIds": [
-      16,
-      10759,
-      10765
-    ],
-    "popularity": 6.1237,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Animation",
-      "Action & Adventure",
-      "Sci-Fi & Fantasy"
-    ]
-  },
-  {
-    "id": 88548,
-    "title": "Put Your Head on My Shoulder",
-    "originalTitle": "致我们暖暖的小时光",
-    "overview": "As Si Tu Mo's graduation is nearing, she is confused about her future plans. Her ordinary days are suddenly shaken up when the genius Physics student Gu Wei Yi appears in her life. The two accidentally end up living together and chaos begins.",
-    "poster": "https://image.tmdb.org/t/p/w500/iuX0TRkczgbkd1tcJD01lvTWQRl.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/iuX0TRkczgbkd1tcJD01lvTWQRl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/cXa2nNeXDQXcBdkH82y2AMcpOOK.jpg",
-    "rating": 7.9,
-    "voteCount": 76,
-    "firstAired": "2019-04-10",
-    "year": "2019",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 6.3411,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 75387,
-    "title": "A Love So Beautiful",
-    "originalTitle": "致我们单纯的小美好",
-    "overview": "The ups and downs of school, family and growing up test the affection between a budding artist and her handsome but indifferent classmate and neighbor.",
-    "poster": "https://image.tmdb.org/t/p/w500/qVtXjxUziCfBdFVOoTbZM5MhndP.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/qVtXjxUziCfBdFVOoTbZM5MhndP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/8HjYmMowFzMAjXeRI6BbjeGIfx5.jpg",
-    "rating": 7.9,
-    "voteCount": 88,
-    "firstAired": "2017-11-09",
-    "year": "2017",
-    "genreIds": [
       35,
-      18
+      10751
     ],
-    "popularity": 6.5591,
+    "popularity": 4.9922,
     "language": "zh",
     "country": "CN",
     "genres": [
+      "Drama",
       "Comedy",
-      "Drama"
+      "Family"
     ]
   },
   {
@@ -1659,7 +1707,7 @@
       10765,
       16
     ],
-    "popularity": 5.1666,
+    "popularity": 5.2877,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1686,7 +1734,7 @@
       35,
       10751
     ],
-    "popularity": 4.4461,
+    "popularity": 5.2266,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1712,85 +1760,13 @@
       9648,
       18
     ],
-    "popularity": 4.1004,
+    "popularity": 5.0416,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Crime",
       "Mystery",
       "Drama"
-    ]
-  },
-  {
-    "id": 65890,
-    "title": "Addicted",
-    "originalTitle": "上瘾",
-    "overview": "Two high school students become entangled in a wildly conflicting emotional relationship that erupts when they discover they are now step-brothers.",
-    "poster": "https://image.tmdb.org/t/p/w500/tSYj6g0be7enulAYqzxVV7MjfWR.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/tSYj6g0be7enulAYqzxVV7MjfWR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2Oezo0ShGPdCkIXQSKjg8x5qaS2.jpg",
-    "rating": 7.5,
-    "voteCount": 69,
-    "firstAired": "2016-01-29",
-    "year": "2016",
-    "genreIds": [
-      18,
-      35
-    ],
-    "popularity": 4.0843,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 87299,
-    "title": "I Hear You",
-    "originalTitle": "最动听的事",
-    "overview": "Bei Er Duo, a girl from an ordinary family, dreams about studying in Japan to be a professional voice actor. However, her mother wants her to marry rich whilst she is young, leading to continuous blind dates which irritate Bei Er Duo. In her desperation to raise funds for studying overseas as well as helping her best friend Tang Li out of a crisis, Bei Er Duo joins a couple reality program, encountering top violin maker Ye Shu Wei.",
-    "poster": "https://image.tmdb.org/t/p/w500/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/2wVMh3vqvt1IgAhextxwUKxaOAH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/5BuVAlwQiLHVqTWITHxaLmp2leB.jpg",
-    "rating": 7.7,
-    "voteCount": 68,
-    "firstAired": "2019-01-28",
-    "year": "2019",
-    "genreIds": [
-      18
-    ],
-    "popularity": 4.5048,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama"
-    ]
-  },
-  {
-    "id": 81494,
-    "title": "Accidentally in Love",
-    "originalTitle": "惹上冷殿下",
-    "overview": "When Situ Feng decides to go back to school, he becomes the center of attention as fans, classmates and the media follow his every move. He meets Chen Qingqing, an ordinary student with a dual personality.",
-    "poster": "https://image.tmdb.org/t/p/w500/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
-    "posterSmall": "https://image.tmdb.org/t/p/w185/cPpOYJg3ARYmc3PpB8zDWOhJRWo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wN1N9YT9BPdpjpp9BTYW1kyjLWG.jpg",
-    "rating": 7.7,
-    "voteCount": 71,
-    "firstAired": "2018-08-08",
-    "year": "2018",
-    "genreIds": [
-      18,
-      35,
-      10751
-    ],
-    "popularity": 4.4726,
-    "language": "zh",
-    "country": "CN",
-    "genres": [
-      "Drama",
-      "Comedy",
-      "Family"
     ]
   },
   {
@@ -1810,13 +1786,37 @@
       9648,
       80
     ],
-    "popularity": 4.6101,
+    "popularity": 4.7055,
     "language": "zh",
     "country": "CN",
     "genres": [
       "Drama",
       "Mystery",
       "Crime"
+    ]
+  },
+  {
+    "id": 65890,
+    "title": "Addicted",
+    "originalTitle": "上瘾",
+    "overview": "Two high school students become entangled in a wildly conflicting emotional relationship that erupts when they discover they are now step-brothers.",
+    "poster": "https://image.tmdb.org/t/p/w500/tSYj6g0be7enulAYqzxVV7MjfWR.jpg",
+    "posterSmall": "https://image.tmdb.org/t/p/w185/tSYj6g0be7enulAYqzxVV7MjfWR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2Oezo0ShGPdCkIXQSKjg8x5qaS2.jpg",
+    "rating": 7.5,
+    "voteCount": 69,
+    "firstAired": "2016-01-29",
+    "year": "2016",
+    "genreIds": [
+      18,
+      35
+    ],
+    "popularity": 4.4521,
+    "language": "zh",
+    "country": "CN",
+    "genres": [
+      "Drama",
+      "Comedy"
     ]
   },
   {
@@ -1834,7 +1834,7 @@
     "genreIds": [
       18
     ],
-    "popularity": 1.4758,
+    "popularity": 1.6714,
     "language": "zh",
     "country": "CN",
     "genres": [
@@ -1854,7 +1854,7 @@
     "firstAired": "",
     "year": "",
     "genreIds": [],
-    "popularity": 0.1134,
+    "popularity": 0.0972,
     "language": "zh",
     "country": "CN",
     "genres": []
